@@ -3,7 +3,6 @@ binds {
     Mod+Space { spawn-sh "noctalia msg panel-toggle launcher"; }
     Mod+S { spawn-sh "noctalia msg panel-toggle control-center"; }
     Mod+Shift+Comma { spawn-sh "noctalia msg settings-toggle"; }
-    Mod+L { spawn-sh "noctalia msg session lock"; }
     Mod+V { spawn-sh "noctalia msg panel-toggle clipboard"; }
     Alt+Tab { spawn-sh "noctalia msg window-switcher hold"; }
     Alt+Shift+Tab { spawn-sh "noctalia msg window-switcher hold reverse"; }
@@ -33,4 +32,14 @@ binds {
 
     // Applications
     Print { spawn-sh "flameshot gui"; }
+    Mod+Return { spawn-sh "ptyxis"; }
+
+    // System
+    // Mod+L { spawn "noctalia" "msg" "session" "lock"; }
+    Mod+L { spawn "gtklock"; }
+}
+
+switch-events {
+    // lid-close { spawn "noctalia" "msg" "session" "lock"; }
+    lid-close { spawn "gtklock"; }
 }
