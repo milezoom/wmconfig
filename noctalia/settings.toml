@@ -207,10 +207,12 @@ telemetry_enabled = true
     grid_columns = 2
 
         [[shell.session.actions]]
-        action = "lock"
+        action = "command"
         command = "gtklock"
         countdown_seconds = 0.0
         enabled = true
+        glyph = "lock"
+        label = "Lock"
         shortcut = "1"
         variant = "default"
 
